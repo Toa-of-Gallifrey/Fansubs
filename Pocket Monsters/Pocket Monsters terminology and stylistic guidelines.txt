@@ -969,7 +969,7 @@ bukiyou ぶきよう (Klutz) - # TBD #
 burein foosu ブレインフォース (Neuroforce) - # TBD #
 chidori ashi ちどりあし (Tangled Feet) - # TBD #
 chikara mochi ちからもち (Huge Power) - Powerhouse
-chikara zuku ちからずく (Sheer Force) - # TBD #
+chikarazuku ちからずく (Sheer Force) - Sheer Force
 chikuden ちくでん (Volt Absorb) - Electricity Reserve
 chosui ちょすい (Water Absorb) - Water Storage
 daaku oora ダークオーラ (Dark Aura) - Dark Aura
