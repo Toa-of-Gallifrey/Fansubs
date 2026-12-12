@@ -946,7 +946,7 @@ aisu feisu アイスフェイス (Ice Face) - Ice Face
 akushuu あくしゅう (Stench) - # TBD #
 ama no jaku あまのじゃく (Contrary) - # TBD #
 ame ukezara あめうけざら (Rain Dish) - # TBD #
-amefurashi あめふらし (Drizzle) - # TBD #
+amefurashi あめふらし (Drizzle) - Rainfall
 anaraizu アナライズ (Analytic) - # TBD #
 AR shisutemu ＡＲシステム (RKS System) - AR System
 arijigoku ありじごく (Arena Trap) - # TBD #
@@ -1641,7 +1641,7 @@ POKÉMON NAMES
 0379 レジスチル Registeel - くろがねポケモン 
 0380 ラティアス Latias - むげんポケモン Boundless Pokémon
 0381 ラティオス Latios - むげんポケモン Boundless Pokémon
-0382 カイオーガ Kaiogre - かいていポケモン Sea Basin Pokémon
+0382 カイオーガ Kaiogre - かいていポケモン Seabed Pokémon
 0383 グラードン Groudon - たいりくポケモン 
 0384 レックウザ Rekkuuza - てんくうポケモン Heavens Pokémon
 0385 ジラーチ Jirachi - ねがいごとポケモン 
