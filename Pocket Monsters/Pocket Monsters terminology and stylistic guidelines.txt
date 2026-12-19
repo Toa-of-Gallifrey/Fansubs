@@ -1331,8 +1331,8 @@ POKÉMON NAMES
 0069 マダツボミ Madatsubomi - フラワーポケモン Flower Pokémon
 0070 ウツドン 
 0071 ウツボット Utsubot - ハエとりポケモン Flycatcher Pokémon
-0072 メノクラゲ Menokurage - くらげポケモン 
-0073 ドククラゲ Dokukurage - くらげポケモン 
+0072 メノクラゲ Menokurage - くらげポケモン Jellyfish Pokémon
+0073 ドククラゲ Dokukurage - くらげポケモン Jellyfish Pokémon
 0074 イシツブテ Ishitsubute - がんせきポケモン Rock Pokémon
 0075 ゴローン Gorone - がんせきポケモン Rock Pokémon
 0076 ゴローニャ Goronya - メガトンポケモン Megaton Pokémon
